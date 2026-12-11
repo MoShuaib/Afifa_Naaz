@@ -8,6 +8,7 @@ export {
   Hero,
   About,
   Services,
+  HowItWorks,
   Testimonial,
   // Journal,
   Contact,

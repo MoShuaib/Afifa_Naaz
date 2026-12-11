@@ -39,8 +39,8 @@ export const services = [
     category: 'Wellbeing',
   },
   {
-    title: 'Pre & Post Pregnancy Diet',
-    text: 'Compassionate nourishment through preconception, pregnancy, and postpartum — supporting both mother and baby.',
+    title: 'Postpartum & C-Section Recovery Nutrition',
+    text: 'Supporting healing, tissue repair, and renewed strength with nutrient-rich foods during the postpartum period and after cesarean delivery.',
     icon: '07',
     category: 'Wellbeing',
   },
