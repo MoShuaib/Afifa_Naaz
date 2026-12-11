@@ -6,7 +6,7 @@ const credentials = [
   'Masters in Nutrition & Dietetics',
   'Certified Diabetes Educator',
   'Certified Gut Health Expert',
-  'Nutrigenomics & Nutrigenetics',
+  'Certified in Nutrigenomics & Nutrigenetics',
 ]
 
 export function About() {
