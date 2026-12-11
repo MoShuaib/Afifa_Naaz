@@ -34,6 +34,7 @@ export function Footer() {
             <nav className="mt-5 flex flex-col gap-3 text-sm text-background/65">
               <Link href="#about" className="transition-colors hover:text-background">About Afifa</Link>
               <Link href="#services" className="transition-colors hover:text-background">What we cover</Link>
+              <Link href="#how-it-works" className="transition-colors hover:text-background">How it works</Link>
               <Link href="#client-success" className="transition-colors hover:text-background">Client Feedback</Link>
               {/* <Link href="#journal" className="transition-colors hover:text-background">Journal</Link> */}
             </nav>

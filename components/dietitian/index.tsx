@@ -2,6 +2,7 @@ import { Header } from './header'
 import { Hero } from './hero'
 import { About } from './about'
 import { Services } from './services'
+import { HowItWorks } from './how-it-works'
 import { Testimonial } from './testimonial'
 // import { Journal } from './journal'
 import { Contact } from './contact'
@@ -16,6 +17,7 @@ export function DietitianSite() {
         <Hero />
         <About />
         <Services />
+        <HowItWorks />
         <Testimonial />
         {/* <Journal /> */}
         <Contact />
@@ -31,6 +33,7 @@ export { Header } from './header'
 export { Hero } from './hero'
 export { About } from './about'
 export { Services } from './services'
+export { HowItWorks } from './how-it-works'
 export { Testimonial } from './testimonial'
 export { Journal } from './journal'
 export { Contact } from './contact'

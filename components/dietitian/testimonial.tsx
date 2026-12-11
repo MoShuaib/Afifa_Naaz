@@ -24,7 +24,7 @@ const testimonials = [
     name: 'Sarah O\'Brien',
     location: 'London, UK',
     avatar: 'SO',
-    condition: 'Pre & Post Pregnancy Diet',
+    condition: 'Postpartum & C-Section Recovery Nutrition',
     rating: 5,
     text: "Afifa supported me through my entire second trimester and postpartum journey. She was so patient, so warm, and so knowledgeable. I finally understood what my body needed instead of just following generic advice. I felt strong even during the hardest weeks.",
   },
